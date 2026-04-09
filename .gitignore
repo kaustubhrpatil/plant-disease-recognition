@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.zip
+Plant_Disease_Dataset/
+.vscode/
+*.h5
